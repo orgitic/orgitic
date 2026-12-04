@@ -2,6 +2,8 @@
 
 ### Competitive Typing. Real Challenges. Global Competition.
 
+<p align="center">   <a href="[https://www.orgitic.com](https://www.orgitic.com)">     <img src="[https://img.shields.io/badge/Website-orgitic.com-blue?style=for-the-badge](https://img.shields.io/badge/Website-orgitic.com-blue?style=for-the-badge)" alt="Website" />   </a> </p>
+
 ## About Us
 
 **Orgitic** is a competitive typing platform designed to make typing practice more engaging through challenges, contests, and competition.
@@ -16,7 +18,6 @@ Our goal is to build an environment where users can improve their typing skills,
 - User profiles and progress tracking
 - Interactive typing experiences
 
-
 ## Our Projects
 
 Explore our development repositories and ongoing projects on GitHub.
@@ -27,6 +28,6 @@ Explore our development repositories and ongoing projects on GitHub.
 
 ---
 
-\<p align="center">
-&#x20; \*\*Orgitic — Type Faster. Compete Better.\*\*
-\</p>
+<p align="center">
+&#x20; Orgitic — Type Faster. Compete Better.
+</p>
