@@ -2,7 +2,7 @@
 
 ### Competitive Typing. Real Challenges. Global Competition.
 
-<p align="center">   <a href="[https://www.orgitic.com](https://www.orgitic.com)">     <img src="[https://img.shields.io/badge/Website-orgitic.com-blue?style=for-the-badge](https://img.shields.io/badge/Website-orgitic.com-blue?style=for-the-badge)" alt="Website" />   </a> </p>
+<p align="center">   <a href="[https://www.orgitic.com](https://www.orgitic.com)">     <img src="https://raw.githubusercontent.com/orgitic/orgitic/refs/heads/main/socail%20media%20logo-small-size.png" alt="Website" />   </a> </p>
 
 ## About Us
 
